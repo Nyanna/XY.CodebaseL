@@ -3,14 +3,14 @@ package net.xy.codebase.util;
 import java.util.function.Consumer;
 
 public class FunctionalConsumer<T> implements Consumer<T>{
+	private IAcceptCallback<T> consumer;
 
 	public FunctionalConsumer(final IAcceptCallback<T> consumer) {
-		// TODO Auto-generated constructor stub
+		this.consumer = consumer;
 	}
 
 	@Override
 	public void accept(T t) {
-		// TODO Auto-generated method stub
-		
+		consumer.accept(t);
 	}
 }
